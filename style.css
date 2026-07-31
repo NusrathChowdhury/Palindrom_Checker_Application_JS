@@ -1,0 +1,71 @@
+
+
+body{
+    background-color: rgb(183, 172, 172);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+
+}
+
+.container{
+    margin:100px auto;
+    max-width: 400px;
+    text-align: center;
+    background-color: antiquewhite;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0, 0, 0.1);
+}
+
+h1{
+    font-size: 28px;
+    color:black;
+}
+input[type='text']{
+    width: 95%;
+    padding: 10px;
+    margin-top: 20px;
+    border: none;
+    box-shadow: 0px 0px 5px rgba(0,0, 0, 0.1);
+    font-size: 16px;
+
+
+}
+button{
+    background-color: teal;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease-in;
+}
+
+button:hover{
+    background-color: rgb(4, 37, 37);
+}
+
+#result{
+    margin: 20px;
+    font-size: 10px;
+    font-weight: bold;
+    
+}
+@keyframes fadeIn{
+    0%{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
+.fadeIn{
+    animation: fadeIn 0.5s ease-in-out;
+}
